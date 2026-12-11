@@ -30,7 +30,7 @@ Minghao Chen is a master's student in Informatics at Kyoto University, specializ
   - Improved text-to-SQL performance on the SPIDER dataset using LLaMA-based models through prompt design and model adaptation.
 
 ## Awards and honors
-- ICPC International Collegiate Programming Contest Regional: Gold Medal
+- [ICPC International Collegiate Programming Contest Regional: Gold Medal]({{ '/files/certificates/2023-icpc-asia-shenyang-regional-gold-medal.pdf' | relative_url }})
 - Northeastern China Collegiate Programming Contest: Champion
 - iGEM Competition: Silver Medal
 - China National Scholarship (Top 0.2% nationwide)
